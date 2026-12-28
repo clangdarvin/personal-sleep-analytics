@@ -1,0 +1,9 @@
+date,sleep_score,sleep_time,actual_sleep_time,deep_sleep,rem_sleep,awake,sleep_latency,supplements_taken
+12/21/26,82,7h 17m,6h 35m,1h 12m,1h 1m,42m,12m,1mg melatonin
+12/22/26,70,6h 41m,6h 15m,1h 18m,1h 3m,21m,6m,1mg melatonin
+12/23/26,83,6h 59m,6h 28m,43m,1h 36m,31m,31m,1mg melatonin
+12/24/26,81,7h 31m,6h 58m,49m,1h 35m,33m,49m,1mg melatonin
+12/25/26,45,3h 17m,3h,50m,39m,17m,1h 1m,1mg melatonin
+12/26/26,75,6h 14m,5h 50m,1h 26m,1h 16m,24m,9m,1mg melatonin
+12/27/26,0,8h 30m,0,0,0,0,0,0
+12/28/26,81,"7h 24m,",6h 57m,1h 24m,1h 22m,27m,34m,"1mg melatonin,magnesium glycimate"
